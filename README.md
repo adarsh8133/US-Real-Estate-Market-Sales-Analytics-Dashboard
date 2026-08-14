@@ -74,6 +74,8 @@ Sales Velocity Consistency: Days on Market (DOM) averages around ~60–63 days a
 Top Performing Brokerages: Alex Johnson (Compass) and Jane Smith (Keller Williams) lead overall portfolio listings, handling over 600 listings each.
 
 ### 👤 Author
-Portfolio / GitHub:@adarsh8133
+
+### Adarsh Dubey 
+ GitHub:@adarsh8133
 
 Tools Used: Power BI Desktop, Power Query, DAX, Excel/CSV
